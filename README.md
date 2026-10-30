@@ -34,45 +34,6 @@ The portal also covers collection reversals and source attribution, recovery das
 
 [Product overview](https://github.com/pnascimento9596/ap-audit-portal-overview)
 
-### WCDraft
-
-*Live product · Source private during release preparation · Public source release planned*
-
-WCDraft is a football drafting game built around tournament history from 1930 through 2026. Players assemble an all-time squad, choose a manager and formation, then run the team through a seeded group and knockout simulation.
-
-The game includes Daily, Classic, Open Draft, Memory, and Blind Open modes. It also has accounts, saved runs, casual and ranked leaderboards, same-seed friend challenges, and versioned share links. Ranked submissions are replayed on the server before they are accepted.
-
-The project combines a deterministic TypeScript game engine, a Python data and ratings pipeline, versioned runtime bundles, licensed public data, authentication, Postgres, social previews, and installable PWA delivery.
-
-`Next.js` · `React` · `TypeScript` · `Python` · `PostgreSQL` · `Vercel` · `Playwright`
-
-[Play WCDraft](https://www.wcdraft.com) · [How to play](https://www.wcdraft.com/how-to-play)
-
-<sub>Independent fan project. Not affiliated with or endorsed by a football governing body.</sub>
-
-### Codex Buddy Reviewer
-
-*Public and open source · Apache 2.0 · Release candidate*
-
-Codex Buddy Reviewer is an independent post-turn code reviewer and persistent companion for OpenAI Codex. It keeps Codex building while one or two separately configured reviewer connections inspect privacy-filtered repository changes in the background.
-
-Buddy captures stable Git checkpoints, applies explicit privacy and authorization gates, validates and attributes structured findings, preserves useful disagreement, and reports partial failures without replacing the worker's result. It reviews and reports, but never edits, applies, or merges implementation changes.
-
-The public release candidate supports Claude Code, Grok CLI, Ollama, and OpenCode reviewer adapters, plus five installable V2 pet companions. The native pet remains owned and rendered by Codex; Buddy owns review orchestration, progress events, receipts, and transcript output.
-
-`JavaScript` · `Codex plugins` · `Git checkpoints` · `Concurrent review` · `Privacy controls` · `Structured validation`
-
-[Source, setup, and documentation](https://github.com/pnascimento9596/codex-buddy-reviewer)
-
-## Other current work
-
-### Facilities Command Center
-
-*Production system · Private source*
-
-A healthcare facilities operations platform for project portfolios, contract renewals, follow-up risk, staleness rules, saved views, audited project updates, spreadsheet round-trips, notifications, and secure attachments.
-
-`Next.js` · `React` · `TypeScript` · `Drizzle` · `Neon PostgreSQL` · `Vercel`
 
 ## Open source and public work
 
