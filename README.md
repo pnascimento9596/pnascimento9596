@@ -8,7 +8,7 @@ Director of Analytics working in healthcare procurement, clinical engineering, a
 
 ### BiotraxIQ
 
-*Production deployment · Private source · Demo by request*
+*Production deployment · Open Source - demo on request
 
 BiotraxIQ is a clinical engineering intelligence platform for hospital finance, procurement, and HTM teams. It brings RFP bids, medical equipment inventories, CMMS work orders, AP and PO spend, and service contracts into one governed workspace.
 
