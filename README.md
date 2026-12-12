@@ -8,7 +8,7 @@ Director of Analytics working in healthcare procurement, clinical engineering, a
 
 ### BiotraxIQ
 
-*Production deployment · Open Source - demo on request
+*Private, in active development · demo on request*
 
 BiotraxIQ is a clinical engineering intelligence platform for hospital finance, procurement, and HTM teams. It brings RFP bids, medical equipment inventories, CMMS work orders, AP and PO spend, and service contracts into one governed workspace.
 
@@ -18,7 +18,7 @@ Ask BiotraxIQ provides workspace-scoped chat and MCP access across inventory, eq
 
 `Python` · `FastAPI` · `PostgreSQL` · `Next.js` · `TypeScript` · `MCP` · `Vercel` · `Render`
 
-[Product overview](https://github.com/pnascimento9596/biotraxiq-overview) · [Open BiotraxIQ](https://biotraxiq.vercel.app/) · [Request a demo](mailto:paulo@pnascimento.dev)
+[Product overview](https://github.com/pnascimento9596/biotraxiq-overview) · [Request a demo](mailto:paulo@pnascimento.dev)
 
 
 ## Open source and public work
